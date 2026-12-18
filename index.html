@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亲情通电视测试 · 官方网站</title>
+<meta name="description" content="亲情通电视测试：电视端微信小程序框架（WMPF）宿主应用，让家人在手机微信里直接呼叫电视，电视大屏接听。">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#162033;--muted:#5a6679;--line:#e3e8f0;--brand:#0b53e0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.7;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(245,247,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:600}
+nav a{margin-left:18px;font-size:14px;color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--brand)}
+.hero{padding:64px 0 36px;text-align:center}
+.hero svg{width:84px;height:84px;border-radius:20px;box-shadow:0 8px 24px rgba(11,83,224,.25)}
+h1{font-size:32px;margin:20px 0 12px}
+.lead{max-width:640px;margin:0 auto 28px;color:var(--muted)}
+.btn{display:inline-block;padding:12px 28px;border-radius:10px;background:var(--brand);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(11,83,224,.28)}
+.btn:hover{background:#0a48c2}
+.meta{margin-top:16px;font-size:13px;color:var(--muted)}
+section{padding:32px 0}
+h2{font-size:22px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.grid h3{margin:0 0 6px;font-size:16px}
+.grid p{margin:0;font-size:14px;color:var(--muted)}
+ol,ul{margin:0;padding-left:20px}
+li{margin:6px 0}
+code{background:#eef2f9;border-radius:6px;padding:2px 6px;font-size:13px}
+.todo{background:#fff6e5;color:#b26a00;border-radius:6px;padding:2px 6px}
+footer{margin-top:24px;padding:24px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);text-align:center}
+@media(max-width:640px){h1{font-size:26px}.hero{padding:40px 0 24px}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">亲情通电视测试</div>
+    <nav>
+      <a href="#intro">介绍</a>
+      <a href="#features">功能</a>
+      <a href="#install">安装</a>
+      <a href="#privacy">隐私</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="亲情通电视测试">
+<defs>
+<linearGradient id="ftv-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A9BFF"/><stop offset="1" stop-color="#0B53E0"/></linearGradient>
+<clipPath id="ftv-screen"><rect x="25.38" y="30.78" width="57.24" height="37.8" rx="3.24" /></clipPath>
+</defs>
+<rect width="108" height="108" rx="23.76" fill="url(#ftv-bg)"/>
+<rect x="47.52" y="75.6" width="12.96" height="5.94" rx="1.08" fill="#FFFFFF"/>
+<rect x="35.64" y="81" width="36.72" height="5.4" rx="2.7" fill="#FFFFFF"/>
+<rect x="18.36" y="23.76" width="71.28" height="51.84" rx="7.56" fill="#FFFFFF"/>
+<rect x="25.38" y="30.78" width="57.24" height="37.8" rx="3.24" fill="#0A2E6E"/>
+<circle cx="54" cy="42.66" r="8.1" fill="#FFFFFF"/>
+<rect x="39.42" y="55.08" width="29.16" height="20.52" rx="8.1" fill="#FFFFFF" clip-path="url(#ftv-screen)"/>
+</svg>
+    <h1>亲情通电视测试</h1>
+    <p class="lead">电视端微信小程序框架（WMPF）宿主应用。家人在手机微信里发起呼叫，电视响铃、大屏接听，双向视频或语音通话。</p>
+    <!-- 下载按钮：把 APK 放到本页面同一目录并保持文件名 app-debug.apk；如不公开 APK，删掉这个按钮即可 -->
+    <a class="btn" href="app-debug.apk" download>下载 APK</a>
+    <p class="meta">版本 0.1.0 · 包名 com.skyworth.familytvtest · 平台 Android</p>
+  </div>
+
+  <section id="intro">
+    <h2>应用介绍</h2>
+    <div class="card">
+      <p>「亲情通电视测试」安装在智能电视上，是微信小程序框架（WMPF）的宿主应用。它把家庭音视频通话带到电视大屏：家人在手机微信小程序里发起呼叫，电视响铃并弹出接听页，接通后即可双向视频或语音通话。</p>
+      <p>本应用需与配套的微信小程序配合使用，单独安装无法完成通话。当前为测试版本，未上架应用市场，通过 APK 直接安装到电视。</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>主要功能</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>视频通话</h3>
+        <p>电视与手机之间双向视频，电视端使用摄像头与麦克风。</p>
+      </div>
+      <div class="card">
+        <h3>语音通话</h3>
+        <p>不开启摄像头，仅使用麦克风与扬声器进行语音通话。</p>
+      </div>
+      <div class="card">
+        <h3>设备绑定</h3>
+        <p>电视端展示二维码，使用微信扫码完成登录与绑定。</p>
+      </div>
+      <div class="card">
+        <h3>来电接听</h3>
+        <p>收到呼叫时弹出接听页，可接听或挂断。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>运行环境与安装</h2>
+    <div class="card">
+      <p><strong>运行环境</strong>：创维智能电视（Android TV），需具备摄像头与麦克风，并保持联网（Wi-Fi 或有线）。</p>
+      <p><strong>安装步骤</strong>：</p>
+      <ol>
+        <li>下载 APK 到电脑。</li>
+        <li>安装到电视：电脑与电视在同一局域网时执行 <code>adb connect &lt;电视IP&gt;:5555</code> 后执行 <code>adb install app-debug.apk</code>；也可以把 APK 拷入 U 盘，在电视上直接安装。</li>
+        <li>打开应用，按界面提示完成设备激活与扫码登录。</li>
+        <li>在手机微信小程序中呼叫电视，电视端接听。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>隐私说明</h2>
+    <div class="card">
+      <ul>
+        <li>应用在激活与注册时会读取设备序列号（SN），并把 SN 与微信推送 token 上报给配套的信令服务，用于把来电路由到这台电视。</li>
+        <li>摄像头与麦克风仅在通话期间启用，通话结束后释放。</li>
+        <li>应用未申请通讯录、位置、短信等与通话无关的权限，不收集这些信息。</li>
+        <li>如需了解更多信息，请联系下方管理员。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>联系方式</h2>
+    <div class="card">
+      <ul>
+        <li>管理员微信：<span class="todo">SuperLearner12138</span></li>
+        <li>邮箱：<span class="todo">chenjimou@skyworth.com</span></li>
+        <li>主体：<span class="todo">深圳创维-RGB电子有限公司</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 <span class="todo">深圳创维-RGB电子有限公司</span> · 亲情通电视测试</div>
+</footer>
+
+</body>
+</html>

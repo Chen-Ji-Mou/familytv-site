@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="亲情通电视测试">
+<defs>
+<linearGradient id="ftv-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A9BFF"/><stop offset="1" stop-color="#0B53E0"/></linearGradient>
+<clipPath id="ftv-screen"><rect x="25.38" y="30.78" width="57.24" height="37.8" rx="3.24" /></clipPath>
+</defs>
+<rect width="108" height="108" rx="23.76" fill="url(#ftv-bg)"/>
+<rect x="47.52" y="75.6" width="12.96" height="5.94" rx="1.08" fill="#FFFFFF"/>
+<rect x="35.64" y="81" width="36.72" height="5.4" rx="2.7" fill="#FFFFFF"/>
+<rect x="18.36" y="23.76" width="71.28" height="51.84" rx="7.56" fill="#FFFFFF"/>
+<rect x="25.38" y="30.78" width="57.24" height="37.8" rx="3.24" fill="#0A2E6E"/>
+<circle cx="54" cy="42.66" r="8.1" fill="#FFFFFF"/>
+<rect x="39.42" y="55.08" width="29.16" height="20.52" rx="8.1" fill="#FFFFFF" clip-path="url(#ftv-screen)"/>
+</svg>
