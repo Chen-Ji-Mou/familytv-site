@@ -136,7 +136,7 @@ function toSvg(size = 108) {
     `<rect x="${n(s.x0)}" y="${n(s.y0)}" width="${n(s.x1 - s.x0)}" height="${n(s.y1 - s.y0)}" rx="${n(s.r)}" ${attrs}/>`
   const white = `fill="${hex(COLOR.white)}"`
   return [
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="亲情通电视测试">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="亲情通电视通话">`,
     '<defs>',
     `<linearGradient id="ftv-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${hex(COLOR.bgTop)}"/><stop offset="1" stop-color="${hex(COLOR.bgBottom)}"/></linearGradient>`,
     `<clipPath id="ftv-screen">${rect(SHAPE.screen, '')}</clipPath>`,
